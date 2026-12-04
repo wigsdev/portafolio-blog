@@ -15,6 +15,19 @@ y este proyecto se adhiere a [Semantic Versioning (SemVer 2.0.0)](https://semver
 
 ---
 
+## [1.0.2] - 2026-12-04
+
+### Mejorado
+
+- **Depuración Ejecutiva de la Presentación (`docs/diapositivas-presentacion.html`):**
+  - Eliminación de notas internas del presentador, exposición de etiquetas de guion (*Acto I/II*, píldoras duplicadas `.slide-req`), atajos de teclado del pie y exceso de emojis decorativos.
+  - Sustitución de *chips* inline con borde (`<code>`) por tipografía limpia en negrita y monospace sin caja para mejorar la legibilidad proyectada.
+  - Alineación estricta 1:1 entre los fragmentos de código visibles y los archivos reales embebidos en los modales (`astro.config.mjs`, `BaseLayout.astro`, `actions/index.ts` y `robots.txt.ts`).
+  - Reemplazo del favicon por defecto de Astro (`public/favicon.svg`) por el logo oficial del portafolio (`public/favicon.png`, `public/favicon.ico` y `public/apple-touch-icon.png` generados con Sharp desde `src/assets/logo.png`) en `BaseHead.astro` y en `docs/diapositivas-presentacion.html`.
+  - Corrección de precisión técnica (`< 1 ms` en memoria en lugar de `0 ms`, fuente *Google / SOASTA*, *"Calidad verificada"* en lugar de *"Cero Deuda Técnica"*) y sincronización de versión (`v1.0.1` / `v1.0.2`).
+
+---
+
 ## [1.0.1] - 2026-11-27
 
 ### Añadido
