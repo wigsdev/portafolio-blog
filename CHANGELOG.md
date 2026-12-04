@@ -15,6 +15,16 @@ y este proyecto se adhiere a [Semantic Versioning (SemVer 2.0.0)](https://semver
 
 ---
 
+## [1.0.3] - 2026-12-04
+
+### Corregido
+
+- **Menú Hamburguesa y Navegación Responsiva en Móvil/Tablet:**
+  - Adición de `[[hidden]]:hidden lg:[[hidden]]:flex`, `lg:flex-nowrap`, `whitespace-nowrap` y tarjeta desplegable flotante redondeada (`absolute inset-x-4 md:inset-x-8 top-[calc(100%+0.5rem)] rounded-2xl bg-surface/95 backdrop-blur-md shadow-xl`) en `src/components/Navigation.astro` para que `display: flex` de Tailwind no anule el atributo HTML `hidden` en móvil y tablet (`< 1024px`), no desplace el contenido al abrirse y garantice una sola fila en escritorio (`>= 1024px`).
+  - Alineación exacta del breakpoint en `src/components/Header.astro` (`(max-width: 1023px)` sincronizado con `lg:` de Tailwind), `shrink-0 lg:hidden` en `.menu-toggle`, `z-30` en `.site-header` y cierre automático en móvil/tablet al hacer clic en un enlace o fuera del header.
+
+---
+
 ## [1.0.2] - 2026-12-04
 
 ### Mejorado
