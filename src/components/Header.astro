@@ -3,7 +3,7 @@ import Logo from "./Logo.astro";
 import Navigation from "./Navigation.astro";
 ---
 
-<header class="site-header sticky top-0 z-10 w-full py-3 md:py-4 border-b border-border bg-background">
+<header class="site-header sticky top-0 z-30 w-full py-3 md:py-4 border-b border-border bg-background">
   <div class="header-content flex items-center justify-between gap-4 w-full max-w-4xl lg:max-w-6xl mx-auto px-4 md:px-8">
     <a
       class="brand-link inline-flex shrink-0 items-center gap-2.5 rounded text-inherit no-underline focus-visible:outline-2 focus-visible:outline-brand-hover"
@@ -21,7 +21,7 @@ import Navigation from "./Navigation.astro";
       </span>
     </a>
     <button
-      class="menu-toggle group relative w-11 h-11 p-0 border border-border rounded-lg text-text bg-surface hover:bg-brand-soft cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-brand"
+      class="menu-toggle group relative shrink-0 lg:hidden w-11 h-11 p-0 border border-border rounded-lg text-text bg-surface hover:bg-brand-soft cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-brand"
       type="button"
       aria-label="Abrir menú de navegación"
       aria-expanded="false"
@@ -39,7 +39,7 @@ import Navigation from "./Navigation.astro";
 <script>
   document.documentElement.classList.add("js");
 
-  const mobileViewport = window.matchMedia("(max-width: 48rem)");
+  const mobileViewport = window.matchMedia("(max-width: 1023px)");
 
   const getMenuElements = () => {
     const menuButton =
@@ -89,7 +89,12 @@ import Navigation from "./Navigation.astro";
       return;
     }
 
-    if (event.target.closest("#primary-navigation a")) {
+    if (
+      mobileViewport.matches &&
+      menuButton.getAttribute("aria-expanded") === "true" &&
+      (event.target.closest("#primary-navigation a") ||
+        !event.target.closest(".site-header"))
+    ) {
       setExpanded(menuButton, navigation, false);
     }
   });
