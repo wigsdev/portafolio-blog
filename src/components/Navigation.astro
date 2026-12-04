@@ -23,7 +23,6 @@ const navLinks = [
 ---
 
 <nav
-  class="primary-navigation [[hidden]]:hidden md:[[hidden]]:flex absolute inset-x-4 top-[calc(100%+0.5rem)] z-20 flex flex-col gap-1 p-3 rounded-2xl border border-border bg-surface/95 backdrop-blur-md shadow-xl md:static md:inset-auto md:z-auto md:w-auto md:flex-row md:flex-wrap md:justify-end md:gap-2 md:p-0 md:rounded-none md:border-0 md:bg-transparent md:backdrop-blur-none md:shadow-none"
   class="primary-navigation [[hidden]]:hidden lg:[[hidden]]:flex absolute inset-x-4 md:inset-x-8 top-[calc(100%+0.5rem)] z-20 flex flex-col gap-1 p-3 rounded-2xl border border-border bg-surface/95 backdrop-blur-md shadow-xl lg:static lg:inset-auto lg:z-auto lg:w-auto lg:flex-row lg:flex-nowrap lg:justify-end lg:gap-2 lg:p-0 lg:rounded-none lg:border-0 lg:bg-transparent lg:backdrop-blur-none lg:shadow-none"
   id="primary-navigation"
   aria-label="Navegación principal"
@@ -33,7 +32,6 @@ const navLinks = [
       href={href}
       aria-current={isCurrent ? "page" : undefined}
       class:list={[
-        "block md:inline-block px-3 py-2.5 md:py-2 rounded-lg text-sm md:text-[0.8125rem] transition-colors no-underline focus-visible:outline-2 focus-visible:outline-brand-hover",
         "block lg:inline-block whitespace-nowrap px-3 py-2.5 lg:py-2 rounded-lg text-sm lg:text-[0.8125rem] transition-colors no-underline focus-visible:outline-2 focus-visible:outline-brand-hover",
         isCurrent
           ? "font-bold text-brand bg-transparent hover:text-brand-hover hover:bg-surface-muted"
