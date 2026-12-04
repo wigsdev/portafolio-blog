@@ -15,6 +15,15 @@ y este proyecto se adhiere a [Semantic Versioning (SemVer 2.0.0)](https://semver
 
 ---
 
+## [1.0.4] - 2026-12-04
+
+### Corregido
+
+- **Atributo `class` Duplicado en `src/components/Navigation.astro`:**
+  - Eliminación de las líneas `md:` duplicadas en `<nav>` y `<a>` que hacían que el navegador ignorara el segundo atributo `class` (`lg:[[hidden]]:flex`), mostrando simultáneamente el botón hamburguesa y la barra horizontal en tablet (`768px–1023px`).
+
+---
+
 ## [1.0.3] - 2026-12-04
 
 ### Corregido
