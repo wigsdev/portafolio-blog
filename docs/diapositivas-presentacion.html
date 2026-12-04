@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../public/favicon.png">
   <title>Portafolio Personal &amp; Blog Técnico — Presentación Ejecutiva (@wigsdev)</title>
 
   <!-- Google Fonts: Atkinson Hyperlegible (Identidad Oficial) + JetBrains Mono (Código) -->
@@ -372,31 +373,26 @@
     .hi-emerald { color: #34d399 !important; font-weight: 700; }
     .hi-cyan { color: #7dd3fc !important; font-weight: 700; }
 
-    /* ── Píldoras Inline de Código Real (Armónicas y Sin Corte) ── */
+    /* ── Identificadores de Código Inline (Sin Chips ni Bordes) ── */
     .info-card code,
     .bullet-list code,
     .rubric-table code {
       font-family: var(--font-code);
-      font-size: 0.85em;
-      font-weight: 600;
-      color: #fda4af;
-      background: rgba(255, 82, 109, 0.1);
-      border: 1px solid rgba(255, 82, 109, 0.25);
-      padding: 0.08rem 0.36rem;
-      border-radius: 5px;
+      font-size: 0.9em;
+      font-weight: 700;
+      color: var(--text-main);
+      background: none;
+      border: none;
+      padding: 0;
       white-space: nowrap;
     }
 
     .cyan-bullets code {
-      color: #7dd3fc;
-      background: rgba(56, 189, 248, 0.1);
-      border-color: rgba(56, 189, 248, 0.26);
+      color: #bae6fd;
     }
 
     .emerald-bullets code {
-      color: #6ee7b7;
-      background: rgba(16, 185, 129, 0.1);
-      border-color: rgba(16, 185, 129, 0.26);
+      color: #a7f3d0;
     }
 
     /* ── Banners Inferiores de Síntesis (Equilibran la Altura de Tarjetas) ── */
@@ -691,7 +687,7 @@
     .demo-center-wrap {
       flex: 1;
       display: flex;
-      align-items: center;
+      align-items: stretch;
       width: 100%;
     }
 
@@ -719,6 +715,20 @@
       font-family: var(--font-code);
       font-size: clamp(0.88rem, 1.02vw, 0.98rem);
       color: var(--text-secondary);
+    }
+
+    .demo-preview-img {
+      height: clamp(195px, 30vh, 250px);
+      aspect-ratio: 16 / 9;
+      width: auto;
+      max-width: 100%;
+      margin-inline: auto;
+      object-fit: contain;
+      background-color: #141416;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      display: block;
     }
 
     /* ── Anillos Lighthouse 4x100 Escalados ── */
@@ -1138,37 +1148,36 @@
     <!-- Cabecera Superior -->
     <header class="deck-header">
       <div class="header-left">
-        <span id="act-pill" class="act-pill act-1">ACTO I · PRODUCTO</span>
+        <span id="act-pill" class="act-pill act-1">PRODUCTO</span>
         <div class="brand-title">
-          <span>🚀</span> Portafolio &amp; Blog <span class="brand-accent">@wigsdev</span>
+          Portafolio &amp; Blog <span class="brand-accent">@wigsdev</span>
         </div>
       </div>
-      <div id="req-badge" class="badge-req">PORTADA · v1.0.0</div>
+      <div id="req-badge" class="badge-req">PORTADA</div>
     </header>
 
     <div class="progress-track" aria-hidden="true">
       <div id="progress-fill" class="progress-fill"></div>
     </div>
 
-    <!-- Área de Diapositivas (12 Slides · 2 Actos Product-First) -->
+    <!-- Área de Diapositivas (12 Slides) -->
     <main class="slide-viewport">
 
       <!-- SLIDE 1: PORTADA -->
       <section class="slide active">
         <div class="cover-layout">
-          <div class="slide-req">📋 Acto I · El Producto &amp; Valor | Sesión 16 — Proyecto Final Astro 7</div>
           <h1 class="cover-title">Portafolio Personal &amp; Blog Técnico</h1>
           <p class="cover-subtitle">
-            Velocidad extrema, arquitectura <strong>Zero-JS por defecto</strong> e hibridación
-            <strong>95% SSG + 5% SSR</strong> con Astro 7.4, Tailwind v4, Preact y Vercel Serverless.
+            Arquitectura híbrida <strong>95% SSG + 5% SSR</strong> con entrega
+            <strong>Zero-JS por defecto</strong> sobre Astro 7.4, Tailwind CSS v4, Preact y Vercel Serverless.
           </p>
 
           <div class="cover-meta">
-            <span>👤 <strong>Wilmer Gulcochía Sánchez (@wigsdev)</strong></span>
+            <span><strong>Wilmer Gulcochía Sánchez (@wigsdev)</strong></span>
             <span>·</span>
-            <span>🎓 Curso: <strong>Astro 7.3 con JavaScript</strong></span>
+            <span>Full-Stack Web Developer</span>
             <span>·</span>
-            <span>🏷️ Versión: <strong>v1.0.0</strong></span>
+            <span>Versión <strong>v1.0.1</strong></span>
           </div>
 
           <div class="kpi-row">
@@ -1186,155 +1195,147 @@
             </div>
             <div class="kpi-box">
               <span class="kpi-value emerald">11 / 11</span>
-              <span class="kpi-label">Tests · 0 Errores TS</span>
+              <span class="kpi-label">Tests · 0 Errores Check</span>
             </div>
           </div>
 
           <div class="cover-links">
             <a href="https://portafolio-blog-seven.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-launch-demo">
-              <span>🌐</span>
               <span>portafolio-blog-seven.vercel.app</span>
               <span>↗</span>
             </a>
             <a href="https://github.com/wigsdev/portafolio-blog" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">
-              <span>💻</span>
               <span>github.com/wigsdev/portafolio-blog</span>
+              <span>↗</span>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- SLIDE 2: EL DOLOR DEL USUARIO -->
+      <!-- SLIDE 2: EL PROBLEMA -->
       <section class="slide">
-        <div class="slide-req">📋 Acto I · El Problema Real | Contexto de Producto (R6, R9)</div>
-        <h2 class="slide-title">🎯 El Dolor del Usuario: ¿Por qué fallan los portafolios actuales?</h2>
+        <h2 class="slide-title">El Problema en Portafolios y Blogs Modernos</h2>
         <div class="split-grid-50">
           <div class="info-card">
-            <h3>❌ Fricción en Soluciones Tradicionales</h3>
+            <h3>Limitaciones en Soluciones Tradicionales</h3>
             <ul class="bullet-list">
               <li><strong>SPAs sobrecargadas de JavaScript:</strong> Descargan entre <span class="hi-brand">300 KB</span> y <span class="hi-brand">1 MB</span> de runtime solo para mostrar texto estático en móviles 4G.</li>
-              <li><strong>Contenido Markdown frágil:</strong> Sin contratos de datos, una fecha inválida o portada faltante rompe la interfaz en producción.</li>
-              <li><strong>Accesibilidad y SEO secundarios:</strong> Bajo contraste en modo oscuro, parpadeos de tema (<em>FOUC</em>) y ausencia de sitemap o RSS.</li>
-              <li><strong>Formularios desprotegidos:</strong> Validación limitada al navegador o dependencia total de servicios cerrados de terceros.</li>
+              <li><strong>Contenido Markdown sin contratos:</strong> Una fecha inválida o portada faltante rompe la interfaz directamente en producción.</li>
+              <li><strong>Accesibilidad y SEO descuidados:</strong> Bajo contraste en modo oscuro, parpadeos de tema (<em>FOUC</em>) y ausencia de sitemap o RSS.</li>
+              <li><strong>Formularios desprotegidos:</strong> Validación limitada al navegador o acoplamiento a servicios cerrados de terceros.</li>
             </ul>
             <div class="quote-banner banner-muted">
-              📉 <strong>Costo real:</strong> Más del <strong>53% de usuarios móviles</strong> abandona un sitio cuando tarda más de 3 segundos en renderizar.
+              <strong>Impacto medido (Google / SOASTA):</strong> Más del <strong>53% de usuarios móviles</strong> abandona un sitio cuando tarda más de 3 segundos en renderizar.
             </div>
           </div>
 
           <div class="info-card highlight-card">
-            <h3>💡 La Oportunidad Product-First</h3>
+            <h3>Enfoque de Producto e Ingeniería</h3>
             <ul class="bullet-list emerald-bullets">
-              <li><strong>Primera prueba de ingeniería:</strong> Un portafolio técnico demuestra criterio arquitectónico ante reclutadores y clientes en los primeros 3 segundos.</li>
-              <li><strong>Plataforma dual unificada:</strong> Integra vitrina de proyectos, credenciales con CV descargable y un <strong>blog técnico de 10 artículos</strong>.</li>
-              <li><strong>Cero desperdicio de recursos:</strong> Entrega HTML estático instantáneo en lectura y activa JS o servidor únicamente donde agrega valor real.</li>
+              <li><strong>Primera evidencia técnica:</strong> Un portafolio de ingeniería demuestra criterio arquitectónico ante clientes y reclutadores desde el primer segundo.</li>
+              <li><strong>Plataforma dual integrada:</strong> Unifica vitrina de proyectos, trayectoria con CV descargable y un <strong>blog técnico de 10 artículos</strong>.</li>
+              <li><strong>Cómputo solo donde aporta valor:</strong> HTML estático instantáneo en lectura y JavaScript o servidor exclusivamente en interacciones puntuales.</li>
             </ul>
             <div class="quote-banner">
-              🧠 <strong>Regla de Oro:</strong> <em>“A nadie le importa cómo construiste el motor hasta que primero siente qué tan rápido y suave viaja el automóvil.”</em>
+              <strong>Objetivo:</strong> Que la velocidad real, la accesibilidad y la estabilidad visual hablen por el proyecto antes de abrir una sola línea de código.
             </div>
           </div>
         </div>
       </section>
 
-      <!-- SLIDE 3: LA SOLUCIÓN Y PROPUESTA DE VALOR -->
+      <!-- SLIDE 3: LA SOLUCIÓN -->
       <section class="slide">
-        <div class="slide-req">📋 Acto I · Propuesta de Valor | Visión Integral (R1–R10)</div>
-        <h2 class="slide-title">💡 La Solución: 3 Pilares Tangibles para el Usuario</h2>
+        <h2 class="slide-title">La Solución: 3 Pilares de Valor Tangible</h2>
         <div class="pillars-grid">
           <div class="info-card highlight-card">
-            <h3><span>⚡</span> 1. Velocidad Instantánea</h3>
+            <h3>1. Velocidad Instantánea</h3>
             <ul class="bullet-list">
-              <li><strong>Zero-JS por defecto:</strong> 26 rutas pre-renderizadas servidas directamente desde Vercel Edge CDN.</li>
-              <li><strong>Pipeline Sharp + CSS Inline:</strong> 35 assets en WebP/SVG y estilos críticos incrustados sin bloqueo de red.</li>
-              <li><strong>Estabilidad visual absoluta:</strong> Tipografía precargada y dimensiones fijas que eliminan saltos de página.</li>
+              <li><strong>Entrega estática en el borde:</strong> 26 rutas pre-renderizadas servidas directamente desde Vercel Edge CDN.</li>
+              <li><strong>Assets optimizados:</strong> Imágenes convertidas a WebP y estilos críticos incrustados sin bloqueo de red.</li>
+              <li><strong>Estabilidad visual absoluta:</strong> Tipografía local precargada y dimensiones explícitas sin saltos de layout.</li>
             </ul>
             <span class="pillar-metric">74.1 KiB · LCP 1.4s · TBT 20ms · CLS 0</span>
           </div>
 
           <div class="info-card">
-            <h3 class="title-cyan"><span>✨</span> 2. Experiencia App-like</h3>
+            <h3 class="title-cyan">2. Experiencia Fluida</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>View Transitions nativas:</strong> Navegación continua entre páginas sin recargas bruscas del navegador.</li>
-              <li><strong>Filtrado reactivo (<span class="hi-cyan">0 ms</span>):</strong> Isla Preact que combina etiquetas y búsqueda de texto en memoria.</li>
-              <li><strong>Modo Oscuro / Claro sin FOUC:</strong> Preferencia persistente con lectura ergonómica en fuente <em>Atkinson</em>.</li>
+              <li><strong>Navegación continua:</strong> Transiciones nativas entre páginas sin recargas bruscas del navegador.</li>
+              <li><strong>Búsqueda instantánea (<span class="hi-cyan">&lt; 1 ms</span>):</strong> Filtrado combinado por etiquetas y texto en memoria sin peticiones de red.</li>
+              <li><strong>Lectura adaptable:</strong> Modo Claro/Oscuro persistente sin parpadeos y fuente de alta legibilidad <em>Atkinson</em>.</li>
             </ul>
-            <span class="pillar-metric">10 Artículos · 6 Proyectos · Filtro 0 ms</span>
+            <span class="pillar-metric">10 Artículos · 6 Proyectos · Filtro &lt; 1 ms</span>
           </div>
 
           <div class="info-card emerald-card">
-            <h3 class="title-emerald"><span>🛡️</span> 3. Rigor de Ingeniería</h3>
+            <h3 class="title-emerald">3. Rigor de Ingeniería</h3>
             <ul class="bullet-list emerald-bullets">
-              <li><strong>Servidor bajo demanda:</strong> Formulario <code>/contacto</code> validado con Astro Actions + Zod en Node 22.</li>
-              <li><strong>Accesibilidad certificada:</strong> Contraste WCAG 2.1 AA (<span class="hi-emerald">5.86:1</span>), navegación por teclado y ARIA.</li>
-              <li><strong>Calidad verificable:</strong> Auditoría estricta de tipos y suite automatizada de pruebas unitarias.</li>
+              <li><strong>Contacto protegido en servidor:</strong> Validación tipada extremo a extremo operativa incluso sin JavaScript cliente.</li>
+              <li><strong>Accesibilidad certificada:</strong> Contraste WCAG 2.1 AA (<span class="hi-emerald">5.86:1</span>), navegación por teclado y semántica ARIA.</li>
+              <li><strong>Calidad verificable:</strong> Tipado estricto y suite automatizada de pruebas unitarias.</li>
             </ul>
             <span class="pillar-metric">4×100 Lighthouse · 11/11 Tests</span>
           </div>
         </div>
       </section>
 
-      <!-- SLIDE 4: DEMO EN VIVO INMEDIATA -->
+      <!-- SLIDE 4: DEMO EN VIVO -->
       <section class="slide">
-        <div class="slide-req">📋 Acto I · Momento ¡Wow! | Validación Directa en Producción (2m 15s)</div>
-        <h2 class="slide-title">🎬 Demostración en Vivo Inmediata (Live Showcase)</h2>
+        <h2 class="slide-title">Demostración en Vivo sobre Producción</h2>
         <div class="split-grid-50">
           <div class="info-card">
-            <h3>🧪 Hoja de Ruta: Camino Feliz + Error Controlado</h3>
+            <h3>Flujos a Recorrer en Pantalla</h3>
             <ul class="bullet-list">
-              <li><strong>1. Fluidez y Tema (<code>/</code> ➔ <code>/sobre-mi/</code> ➔ <code>/proyectos/</code>):</strong> Transiciones suaves sin recarga y alternancia Dark/Light sin parpadeos.</li>
-              <li><strong>2. Isla Interactiva y MDX (<code>/blog/</code>):</strong> Búsqueda y filtro por etiquetas en <span class="hi-brand">0 ms</span> sobre los 10 artículos y lectura <code>.mdx</code>.</li>
-              <li><strong>3. Error Controlado y Éxito SSR (<code>/contacto/</code>):</strong> Provocar rechazo de servidor con <strong>Zod</strong> (<code>aria-invalid</code>) y luego envío válido (<span class="hi-emerald">HTTP 200</span>).</li>
-              <li><strong>4. Evidencia en DevTools:</strong> Consola con <span class="hi-emerald">0 errores</span>, entrega WebP y reporte <strong>4×100 Lighthouse</strong>.</li>
+              <li><strong>1. Navegación y Tema (/ → /sobre-mi/ → /proyectos/):</strong> View Transitions sin recarga completa y alternancia Dark/Light persistente sin parpadeos.</li>
+              <li><strong>2. Catálogo y Lectura Técnica (/blog/):</strong> Filtrado reactivo en <span class="hi-brand">&lt; 1 ms</span> sobre los 10 artículos, paginación y lectura de contenido <strong>MDX</strong>.</li>
+              <li><strong>3. Validación en Servidor (/contacto/):</strong> Respuesta accesible ante datos incompletos con <strong>Zod</strong> y confirmación exitosa en Vercel Serverless (<span class="hi-emerald">HTTP 200</span>).</li>
+              <li><strong>4. Inspección en DevTools:</strong> Consola con <span class="hi-emerald">0 errores</span>, entrega de imágenes WebP y reporte <strong>4×100 Lighthouse</strong>.</li>
             </ul>
             <div class="card-takeaway">
-              ⏱️ <strong>Tiempo objetivo:</strong> 2 min 15 s mostrando el producto real antes de pasar al código.
+              <strong>Entorno en vivo:</strong> Vercel Edge CDN + Serverless Node 22.
             </div>
           </div>
 
           <div class="info-card highlight-card">
-            <h3>🌐 Aplicación Activa en Producción</h3>
+            <h3>Acceso Directo a Producción</h3>
             <div class="demo-center-wrap">
-              <div class="demo-box">
-                <span style="color: var(--text-secondary); font-size: clamp(1rem, 1.22vw, 1.15rem);">
-                  Despliegue oficial <strong>v1.0.0</strong> en Vercel Edge CDN + Serverless Node 22
-                </span>
+              <div class="demo-box" style="height: 100%; justify-content: space-between; padding: clamp(0.85rem, 1.6vh, 1.25rem); gap: clamp(0.6rem, 1.2vh, 0.9rem);">
+                <a href="https://portafolio-blog-seven.vercel.app/" target="_blank" rel="noopener noreferrer" style="width: 100%; display: block;">
+                  <img src="preview.png" alt="Vista previa en producción del Portafolio Personal y Blog Técnico" class="demo-preview-img" />
+                </a>
                 <a href="https://portafolio-blog-seven.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-launch-demo">
-                  <span>🚀</span>
-                  <span>Abrir Portafolio en Producción</span>
+                  <span>Abrir Sitio en Producción</span>
                   <span>↗</span>
                 </a>
-                <span class="demo-note">https://portafolio-blog-seven.vercel.app/</span>
-
                 <div class="demo-shortcuts">
-                  <a href="https://portafolio-blog-seven.vercel.app/blog/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">📝 /blog/</a>
-                  <a href="https://portafolio-blog-seven.vercel.app/contacto/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">✉️ /contacto/</a>
-                  <a href="https://portafolio-blog-seven.vercel.app/rss.xml" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">📡 /rss.xml</a>
-                  <a href="https://portafolio-blog-seven.vercel.app/robots.txt" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">🤖 /robots.txt</a>
+                  <a href="https://portafolio-blog-seven.vercel.app/blog/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">/blog/</a>
+                  <a href="https://portafolio-blog-seven.vercel.app/contacto/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">/contacto/</a>
+                  <a href="https://portafolio-blog-seven.vercel.app/rss.xml" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">/rss.xml</a>
+                  <a href="https://portafolio-blog-seven.vercel.app/robots.txt" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">/robots.txt</a>
                 </div>
               </div>
             </div>
             <div class="card-takeaway">
-              💡 <strong>Plan B Offline:</strong> <code>pnpm preview</code> ejecuta el build local con <code>@astrojs/node</code>.
+              <strong>Repositorio:</strong> <a href="https://github.com/wigsdev/portafolio-blog" target="_blank" rel="noopener noreferrer" style="color: var(--text-main); text-decoration: none;">github.com/wigsdev/portafolio-blog ↗</a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- SLIDE 5: UI/UX, ACCESIBILIDAD Y ASSETS -->
+      <!-- SLIDE 5: DISEÑO, ACCESIBILIDAD Y ASSETS -->
       <section class="slide">
-        <div class="slide-req">📋 Acto I · UI/UX &amp; Rendimiento | Requisitos R2 (Estilos/Font API), R5 (&lt;Image /&gt;) &amp; R7</div>
-        <h2 class="slide-title">🎨 Diseño Inclusivo, Contraste WCAG AA y Pipeline Sharp</h2>
+        <h2 class="slide-title">Diseño Inclusivo, Contraste WCAG AA y Pipeline Sharp</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3>💡 Decisiones de Experiencia y Accesibilidad</h3>
+            <h3>Decisiones de Experiencia y Rendimiento</h3>
             <ul class="bullet-list">
-              <li><strong>Tailwind CSS v4 + Tokens:</strong> Variables en <code>:root</code> y <code>html.dark</code> integradas con <code>@theme</code> y <code>@custom-variant</code>.</li>
-              <li><strong>Astro Font API Local:</strong> Tipografía <em>Atkinson</em> servida con <code>fontProviders.local()</code> y <code>&lt;Font preload /&gt;</code> sin peticiones externas.</li>
+              <li><strong>Tailwind CSS v4 + Tokens:</strong> Variables en <code>:root</code> y <code>html.dark</code> expuestas mediante <code>@theme</code> y <code>@custom-variant</code>.</li>
+              <li><strong>Astro Font API Local:</strong> Fuente <em>Atkinson</em> servida con <code>fontProviders.local()</code> y <code>&lt;Font preload /&gt;</code> sin peticiones a terceros.</li>
               <li><strong>Contraste WCAG 2.1 AA (<span class="hi-emerald">100/100</span>):</strong> Texto <span class="color-swatch" style="background:#141416"></span><code>#141416</code> sobre <span class="color-swatch" style="background:#ff526d"></span><code>#ff526d</code> elevando el ratio de <span class="hi-brand">3.14:1</span> a <span class="hi-emerald">5.86:1</span>.</li>
-              <li><strong>Imágenes <code>&lt;Image /&gt;</code> + Sharp:</strong> 35 assets convertidos a WebP con dimensiones explícitas (<span class="hi-emerald">CLS = 0</span>).</li>
+              <li><strong>Imágenes <code>&lt;Image /&gt;</code> + Sharp:</strong> 35 assets procesados a WebP con dimensiones explícitas (<span class="hi-emerald">CLS = 0</span>).</li>
             </ul>
             <div class="card-takeaway">
-              🖼️ <strong>Impacto Sharp:</strong> Avatares reducidos de <strong>23.9 KiB a solo 238 B</strong> (-99% de peso).
+              <strong>Impacto Sharp:</strong> Avatares reducidos de <strong>23.9 KiB a 238 B</strong> (-99% de transferencia).
             </div>
           </div>
 
@@ -1360,7 +1361,7 @@
   <span class="attr">--font-atkinson</span>: <span class="str">"Atkinson"</span>, system-ui, sans-serif;
 }
 
-<span class="cm">/* Modo Oscuro — Contraste WCAG 2.1 AA: 5.86:1 */</span>
+<span class="cm">/* Tokens de color: modo oscuro (Contraste 5.86:1) */</span>
 <span class="tag">html.dark</span> {
   <span class="attr">--color-brand</span>: <span class="num">#ff526d</span>;
   <span class="attr">--color-brand-hover</span>: <span class="num">#ff758c</span>;
@@ -1374,19 +1375,18 @@
 
       <!-- SLIDE 6: ARQUITECTURA HÍBRIDA -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Ingeniería | Requisitos R1 (Arquitectura), R8 (SSR) &amp; R10 (Vercel)</div>
-        <h2 class="slide-title">🏛️ Arquitectura Híbrida (95% SSG + 5% SSR) y Adaptador Dual</h2>
+        <h2 class="slide-title">Arquitectura Híbrida (95% SSG + 5% SSR) y Adaptador Dual</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3 class="title-cyan">💡 Ingeniería Sin Vendor Lock-in</h3>
+            <h3 class="title-cyan">Ingeniería Sin Vendor Lock-in</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>95% SSG (Vercel Edge CDN):</strong> 26 rutas estáticas pre-renderizadas (inicio, proyectos, sobre mí, 10 posts, 9 tags, <code>robots.txt</code> y <code>rss.xml</code>).</li>
-              <li><strong>5% SSR (Serverless Node 22):</strong> Únicamente <code>/contacto</code> y <code>_actions/contact</code> ejecutan cómputo bajo demanda.</li>
-              <li><strong>Adaptador Condicional Dual:</strong> Activa <code>@astrojs/vercel</code> en la nube y <code>@astrojs/node</code> en local para preservar <code>pnpm preview</code>.</li>
+              <li><strong>95% SSG (Vercel Edge CDN):</strong> 26 rutas estáticas pre-renderizadas (inicio, proyectos, sobre mí, 10 posts, 9 tags, <strong>robots.txt</strong> y <strong>rss.xml</strong>).</li>
+              <li><strong>5% SSR (Serverless Node 22):</strong> Únicamente <strong>/contacto</strong> y <code>_actions/contact</code> ejecutan lógica bajo demanda.</li>
+              <li><strong>Adaptador Condicional Dual:</strong> Activa <code>@astrojs/vercel</code> en la nube y <code>@astrojs/node</code> en local para conservar <code>pnpm preview</code>.</li>
               <li><strong>CSS Crítico Inline:</strong> <code>inlineStylesheets: "always"</code> elimina hojas externas bloqueantes del primer pintado.</li>
             </ul>
             <div class="card-takeaway takeaway-cyan">
-              ⚡ <strong>Build verificado:</strong> Compilación limpia en <strong>9.2 s</strong> (local) + Build Output API v3.
+              <strong>Build verificado:</strong> Compilación limpia en <strong>9.2 s</strong> en local + Build Output API v3.
             </div>
           </div>
 
@@ -1402,11 +1402,10 @@
                 </button>
               </div>
             </div>
-            <pre><code><span class="kw">const</span> prodUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-<span class="kw">const</span> siteUrl =
+            <pre><code><span class="kw">const</span> siteUrl =
   process.env.SITE_URL ||
-  (prodUrl
-    ? <span class="str">`https://${prodUrl}`</span>
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? <span class="str">`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`</span>
     : <span class="str">"https://portafolio-blog-seven.vercel.app"</span>);
 
 <span class="kw">export default</span> <span class="fn">defineConfig</span>({
@@ -1417,7 +1416,9 @@
   integrations: [<span class="fn">mdx</span>(), <span class="fn">sitemap</span>(), <span class="fn">preact</span>()],
   build: { inlineStylesheets: <span class="str">"always"</span> },
   image: { service: <span class="fn">sharpImageService</span>() },
-  fonts: [{ provider: fontProviders.<span class="fn">local</span>(), name: <span class="str">"Atkinson"</span> }],
+  fonts: [
+    { provider: fontProviders.<span class="fn">local</span>(), name: <span class="str">"Atkinson"</span>, <span class="cm">/* ... */</span> },
+  ],
   vite: { plugins: [<span class="fn">tailwindcss</span>()] },
 });</code></pre>
           </div>
@@ -1426,19 +1427,18 @@
 
       <!-- SLIDE 7: COMPONENTES, LAYOUTS Y VIEW TRANSITIONS -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Ingeniería | Requisitos R1 (Layout + ≥4 Componentes) &amp; R7 (View Transitions)</div>
-        <h2 class="slide-title">🧩 Composición Modular: Layouts, Props, Slots y Transiciones</h2>
+        <h2 class="slide-title">Composición Modular: Layouts, Props, Slots y Transiciones</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3 class="title-cyan">💡 Reutilización Real y Cero Parpadeos</h3>
+            <h3 class="title-cyan">Reutilización Real y Cero Parpadeos</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>2 Layouts Anidables:</strong> <code>BaseLayout.astro</code> (estructura global, SEO, tema y <code>&lt;slot /&gt;</code>) y <code>BlogPost.astro</code> (lectura editorial).</li>
-              <li><strong>16 Componentes Tipados:</strong> <code>ProjectCard</code>, <code>BlogCard</code>, <code>BlogCardItem</code>, <code>CredentialCard</code>, <code>Badge</code>, <code>Header</code>, <code>Navigation</code> y <code>ThemeToggle</code>.</li>
+              <li><strong>2 Layouts Anidables:</strong> <strong>BaseLayout</strong> (estructura global, SEO, tema y <code>&lt;slot /&gt;</code>) y <strong>BlogPost</strong> (lectura editorial).</li>
+              <li><strong>16 Componentes Tipados:</strong> <strong>ProjectCard</strong>, <strong>BlogCard</strong>, <strong>BlogCardItem</strong>, <strong>CredentialCard</strong>, <strong>Badge</strong>, <strong>Header</strong>, <strong>Navigation</strong> y <strong>ThemeToggle</strong>.</li>
               <li><strong>View Transitions sin FOUC:</strong> <code>&lt;ClientRouter /&gt;</code> coordina la navegación mientras <code>astro:after-swap</code> preserva <code>html.dark</code>.</li>
               <li><strong>Accesibilidad Semántica:</strong> Landmarks HTML5 y enlaces de proyectos desambiguados con <code>aria-label</code> contextuales.</li>
             </ul>
             <div class="card-takeaway takeaway-cyan">
-              🧩 <strong>Supera la rúbrica (4x):</strong> 16 componentes modulares frente al mínimo de 4 exigido.
+              <strong>Desacoplamiento modular:</strong> 16 componentes atómicos tipados y reutilizables en todo el sitio.
             </div>
           </div>
 
@@ -1459,13 +1459,16 @@
 <span class="kw">interface</span> Props {
   pageTitle?: string; description?: string; image?: ImageMetadata;
 }
-<span class="kw">const</span> { pageTitle = SITE_TITLE, description } = Astro.props;
+<span class="kw">const</span> {
+  pageTitle = SITE_TITLE,
+  description = SITE_DESCRIPTION,
+} = Astro.props;
 <span class="cm">---</span>
 <span class="tag">&lt;html</span> <span class="attr">lang</span>=<span class="str">"es"</span><span class="tag">&gt;</span>
   <span class="tag">&lt;head&gt;</span>
     <span class="tag">&lt;BaseHead</span> <span class="attr">title</span>={pageTitle} <span class="attr">description</span>={description} <span class="tag">/&gt;</span>
     <span class="tag">&lt;script</span> <span class="attr">is:inline</span><span class="tag">&gt;</span>
-      <span class="fn">applyTheme</span>(); <span class="cm">// Evita FOUC antes del pintado</span>
+      <span class="fn">applyTheme</span>();
       document.<span class="fn">addEventListener</span>(<span class="str">"astro:after-swap"</span>, applyTheme);
     <span class="tag">&lt;/script&gt;</span>
     <span class="tag">&lt;ClientRouter</span> <span class="tag">/&gt;</span>
@@ -1478,19 +1481,18 @@
 
       <!-- SLIDE 8: CONTENT COLLECTIONS Y RUTAS DINÁMICAS -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Ingeniería | Requisitos R3 (Colección Zod ≥5) &amp; R4 (getStaticPaths + Paginación)</div>
-        <h2 class="slide-title">📚 Content Collections con Zod y Rutas Dinámicas Paginadas</h2>
+        <h2 class="slide-title">Content Collections con Zod y Rutas Dinámicas Paginadas</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3 class="title-cyan">💡 Contenido Tipado en Tiempo de Compilación</h3>
+            <h3 class="title-cyan">Contenido Tipado en Tiempo de Compilación</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>Content Layer API:</strong> <code>glob()</code> indexa <strong>10 artículos técnicos</strong> (9 <code>.md</code> + 1 <code>.mdx</code>) validando frontmatter y portadas con <strong>Zod</strong>.</li>
-              <li><strong>Rutas Dinámicas:</strong> <code>getStaticPaths()</code> genera cada artículo en <code>[...slug].astro</code> y páginas por tema en <code>tags/[tag].astro</code>.</li>
-              <li><strong>Paginación Estática:</strong> <code>[...page].astro</code> usa <code>paginate()</code> para servir <code>/blog/</code> y <code>/blog/2/</code> con navegación accesible.</li>
-              <li><strong>Cálculo Automático:</strong> Estima el tiempo de lectura (200 ppm) y serializa el catálogo completo hacia la isla de búsqueda.</li>
+              <li><strong>Content Layer API:</strong> <code>glob()</code> indexa <strong>10 artículos técnicos</strong> (9 Markdown + 1 MDX) validando frontmatter y portadas con <strong>Zod</strong>.</li>
+              <li><strong>Rutas Dinámicas:</strong> <code>getStaticPaths()</code> genera cada artículo en <strong>[...slug].astro</strong> y páginas por tema en <strong>tags/[tag].astro</strong>.</li>
+              <li><strong>Paginación Estática:</strong> <strong>[...page].astro</strong> usa <code>paginate()</code> para servir <strong>/blog/</strong> y <strong>/blog/2/</strong> con navegación accesible.</li>
+              <li><strong>Metadatos Derivados:</strong> Calcula el tiempo de lectura (200 ppm) y serializa el catálogo completo hacia la isla de búsqueda.</li>
             </ul>
             <div class="card-takeaway takeaway-cyan">
-              📚 <strong>Doble del mínimo:</strong> 10 entradas validadas en compilación (mínimo requerido: 5).
+              <strong>Integridad garantizada:</strong> 10 entradas validadas en compilación; ningún frontmatter roto llega a producción.
             </div>
           </div>
 
@@ -1534,19 +1536,18 @@
 
       <!-- SLIDE 9: ZERO-JS E ISLA PREACT -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Ingeniería | Requisito R6 (Isla Interactiva con client:*)</div>
-        <h2 class="slide-title">🏝️ Filosofía Zero-JS e Isla Interactiva con Preact (DRY)</h2>
+        <h2 class="slide-title">Filosofía Zero-JS e Isla Interactiva con Preact</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3 class="title-cyan">💡 Hidratación Selectiva sin Desperdicio</h3>
+            <h3 class="title-cyan">Hidratación Selectiva sin Desperdicio</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>Hidratación Quirúrgica:</strong> Solo <code>BlogFilterIsland.tsx</code> usa <code>client:load</code> cargando el runtime ligero de <strong>Preact (~3 KB)</strong> en <code>/blog/</code>.</li>
-              <li><strong>Filtrado en Memoria:</strong> <code>useMemo</code> cruza etiqueta activa + búsqueda textual en <span class="hi-cyan">0 ms</span> sin peticiones de red.</li>
+              <li><strong>Hidratación Quirúrgica:</strong> Solo <strong>BlogFilterIsland</strong> usa <code>client:load</code> cargando el runtime ligero de <strong>Preact (~3 KB)</strong> en <strong>/blog/</strong>.</li>
+              <li><strong>Filtrado en Memoria:</strong> <code>useMemo</code> cruza etiqueta activa + búsqueda textual en <span class="hi-cyan">&lt; 1 ms</span> sin peticiones de red.</li>
               <li><strong>Slot Estático Híbrido:</strong> Recibe <code>&lt;Pagination /&gt;</code> como <code>children</code> y lo oculta automáticamente al buscar o filtrar.</li>
-              <li><strong>Arquitectura DRY:</strong> <code>BlogCardItem.tsx</code> unifica la tarjeta del blog para renderizarse 1:1 tanto en Astro como en Preact.</li>
+              <li><strong>Arquitectura DRY:</strong> <strong>BlogCardItem</strong> unifica la tarjeta del blog para renderizarse 1:1 tanto en Astro como en Preact.</li>
             </ul>
             <div class="card-takeaway takeaway-cyan">
-              🏝️ <strong>Resultado Zero-JS:</strong> Inicio, Proyectos, Sobre mí y Posts cargan <strong>0 KB de Preact</strong>.
+              <strong>Alcance Zero-JS:</strong> Inicio, Proyectos, Sobre mí y los 10 artículos cargan <strong>0 KB de Preact</strong>.
             </div>
           </div>
 
@@ -1566,19 +1567,19 @@
   <span class="kw">const</span> query = searchQuery.<span class="fn">trim</span>().<span class="fn">toLowerCase</span>();
   <span class="kw">const</span> isFiltered = selectedTag !== <span class="str">"all"</span> || query.length &gt; <span class="num">0</span>;
 
-  <span class="kw">if</span> (!isFiltered &amp;&amp; initialPosts?.length) {
+  <span class="kw">if</span> (!isFiltered &amp;&amp; initialPosts &amp;&amp; initialPosts.length &gt; <span class="num">0</span>) {
     <span class="kw">return</span> posts.<span class="fn">filter</span>((p) =&gt; initialPosts.<span class="fn">includes</span>(p.id));
   }
   <span class="kw">return</span> posts.<span class="fn">filter</span>((post) =&gt; {
-    <span class="kw">const</span> byTag =
+    <span class="kw">const</span> matchesTag =
       selectedTag === <span class="str">"all"</span> || post.tags.<span class="fn">includes</span>(selectedTag);
-    <span class="kw">if</span> (!byTag || !query) <span class="kw">return</span> byTag;
+    <span class="kw">if</span> (!matchesTag) <span class="kw">return false</span>;
+    <span class="kw">if</span> (!query) <span class="kw">return true</span>;
     <span class="kw">return</span> post.title.<span class="fn">toLowerCase</span>().<span class="fn">includes</span>(query) ||
            post.description.<span class="fn">toLowerCase</span>().<span class="fn">includes</span>(query);
   });
 }, [posts, selectedTag, searchQuery]);
 
-<span class="cm">/* Tarjeta DRY + Paginación estática condicional */</span>
 {filteredPosts.<span class="fn">map</span>((p) =&gt; <span class="tag">&lt;BlogCardItem</span> <span class="attr">key</span>={p.id} <span class="attr">post</span>={p} <span class="tag">/&gt;</span>)}
 {selectedTag === <span class="str">"all"</span> &amp;&amp; !searchQuery.<span class="fn">trim</span>() &amp;&amp; children}</code></pre>
           </div>
@@ -1587,19 +1588,18 @@
 
       <!-- SLIDE 10: ASTRO ACTIONS + ZOD -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Ingeniería | Requisito R8 (Función de Servidor con Validación)</div>
-        <h2 class="slide-title">⚙️ Servidor Bajo Demanda: Astro Actions + Zod en Vercel</h2>
+        <h2 class="slide-title">Servidor Bajo Demanda: Astro Actions + Zod en Vercel</h2>
         <div class="split-grid">
           <div class="info-card">
-            <h3 class="title-cyan">💡 Validación Tipada de Extremo a Extremo</h3>
+            <h3 class="title-cyan">Validación Tipada de Extremo a Extremo</h3>
             <ul class="bullet-list cyan-bullets">
-              <li><strong>SSR Exclusivo Opt-in:</strong> <code>prerender = false</code> en <code>contacto.astro</code> mantiene estático el 95% restante del proyecto.</li>
-              <li><strong>Contrato Zod (<code>contactSchema</code>):</strong> Valida <code>nombre</code>, <code>email</code> (<code>z.email()</code>), <code>asunto</code> y <code>mensaje</code> con reglas de longitud.</li>
+              <li><strong>SSR Exclusivo Opt-in:</strong> <code>prerender = false</code> en <strong>contacto.astro</strong> mantiene estático el 95% restante del sitio.</li>
+              <li><strong>Contrato Zod Compartido:</strong> <code>contactSchema</code> valida <strong>nombre</strong>, <strong>email</strong> (<code>z.email()</code>), <strong>asunto</strong> y <strong>mensaje</strong> con reglas de longitud.</li>
               <li><strong>Mejora Progresiva Nativa:</strong> <code>&lt;form action=&#123;actions.contact&#125;&gt;</code> opera incluso sin JS cliente y mapea errores con <code>isInputError()</code>.</li>
-              <li><strong>Ejecución Serverless Real:</strong> Desplegado y probado con <code>FormData</code> en vivo sobre Vercel Node 22 (<span class="hi-emerald">HTTP 200</span>).</li>
+              <li><strong>Ejecución Serverless Real:</strong> Validado con <code>FormData</code> en vivo sobre Vercel Node 22 (<span class="hi-emerald">HTTP 200</span>).</li>
             </ul>
             <div class="card-takeaway takeaway-cyan">
-              🛡️ <strong>Defensa en profundidad:</strong> 5 pruebas unitarias en Vitest blindan <code>contactSchema</code>.
+              <strong>Cobertura de contrato:</strong> 5 pruebas unitarias en Vitest blindan <code>contactSchema</code>.
             </div>
           </div>
 
@@ -1618,7 +1618,7 @@
                 </button>
               </div>
             </div>
-            <pre><code><span class="cm">// src/actions/index.ts — Astro Action Serverless</span>
+            <pre><code><span class="cm">// src/actions/index.ts</span>
 <span class="kw">export const</span> server = {
   contact: <span class="fn">defineAction</span>({
     accept: <span class="str">'form'</span>,
@@ -1626,15 +1626,15 @@
     handler: <span class="kw">async</span> (input) =&gt; ({
       success: <span class="kw">true</span>,
       nombre: input.nombre,
-      message: <span class="str">'¡Gracias por contactarme! Te responderé pronto.'</span>,
+      message: <span class="str">'¡Gracias por contactarme! ...'</span>, <span class="cm">/* Ver modal */</span>
     }),
   }),
 };
 
-<span class="cm">// src/pages/contacto.astro — Consumo SSR tipado</span>
+<span class="cm">// src/pages/contacto.astro</span>
 <span class="kw">export const</span> prerender = <span class="kw">false</span>;
 <span class="kw">const</span> result = Astro.<span class="fn">getActionResult</span>(actions.contact);
-<span class="kw">const</span> errors = <span class="fn">isInputError</span>(result?.error)
+<span class="kw">const</span> inputErrors = <span class="fn">isInputError</span>(result?.error)
   ? result.error.fields : {};</code></pre>
           </div>
         </div>
@@ -1642,11 +1642,10 @@
 
       <!-- SLIDE 11: SEO, TESTING Y LIGHTHOUSE 4x100 -->
       <section class="slide">
-        <div class="slide-req req-tech">⚙️ Acto II · Calidad | Requisitos R9 (SEO, Sitemap, Lighthouse ≥90) &amp; R10 (Build Limpio)</div>
-        <h2 class="slide-title">📊 SEO Técnico, Suite Vitest y Certificación 4×100</h2>
-        <div class="split-grid-50">
+        <h2 class="slide-title">SEO Técnico, Suite Vitest y Certificación 4×100</h2>
+        <div class="split-grid">
           <div class="info-card emerald-card">
-            <h3 class="title-emerald">🏆 Lighthouse Real en Producción (Moto G Power · Slow 4G)</h3>
+            <h3 class="title-emerald">Lighthouse en Producción (Moto G Power · Slow 4G)</h3>
 
             <div class="lh-grid">
               <div class="lh-item">
@@ -1675,9 +1674,9 @@
             </div>
 
             <ul class="bullet-list emerald-bullets compact-bullets">
-              <li><strong><code>astro check</code>:</strong> <span class="hi-emerald">0 errors · 0 warnings · 0 hints</span> en los 41 archivos del proyecto.</li>
-              <li><strong>Vitest 5:</strong> <span class="hi-emerald">4/4 suites · 11/11 tests</span> validando Zod, contraste WCAG, SEO y smoke.</li>
-              <li><strong>SEO Completo:</strong> Canonical, OpenGraph, Twitter Cards, <code>sitemap-index.xml</code>, <code>rss.xml</code> y <code>robots.txt.ts</code>.</li>
+              <li><strong>astro check:</strong> <span class="hi-emerald">0 errors · 0 warnings · 0 hints</span> en 41 archivos.</li>
+              <li><strong>Vitest 5:</strong> <span class="hi-emerald">4/4 suites · 11/11 tests</span> (Zod, contraste WCAG, SEO y smoke).</li>
+              <li><strong>SEO Técnico:</strong> Canonical, OpenGraph, Twitter Cards, <strong>sitemap-index.xml</strong>, <strong>rss.xml</strong> y <strong>robots.txt.ts</strong>.</li>
             </ul>
           </div>
 
@@ -1696,22 +1695,19 @@
                 </button>
               </div>
             </div>
-            <pre><code><span class="cm">// src/pages/robots.txt.ts — Fuente Única SEO</span>
+            <pre style="font-size: clamp(0.86rem, 1.02vw, 1rem);"><code><span class="cm">// src/pages/robots.txt.ts</span>
 <span class="kw">import type</span> { APIRoute } <span class="kw">from</span> <span class="str">"astro"</span>;
 
 <span class="kw">export const</span> prerender = <span class="kw">true</span>;
 
 <span class="kw">export const</span> <span class="fn">GET</span>: APIRoute = ({ site }) =&gt; {
   <span class="kw">const</span> sitemapURL = <span class="kw">new</span> <span class="fn">URL</span>(<span class="str">"sitemap-index.xml"</span>, site);
-  <span class="kw">const</span> body = [
-    <span class="str">"User-agent: *"</span>,
-    <span class="str">"Allow: /"</span>,
-    <span class="str">""</span>,
-    <span class="str">`Sitemap: ${sitemapURL.href}`</span>,
-  ].<span class="fn">join</span>(<span class="str">"\n"</span>);
+  <span class="kw">const</span> body = <span class="str">`User-agent: *\nAllow: /\n\nSitemap: ${sitemapURL.href}\n`</span>;
 
   <span class="kw">return new</span> <span class="fn">Response</span>(body, {
-    headers: { <span class="str">"Content-Type"</span>: <span class="str">"text/plain; charset=utf-8"</span> },
+    headers: {
+      <span class="str">"Content-Type"</span>: <span class="str">"text/plain; charset=utf-8"</span>,
+    },
   });
 };</code></pre>
           </div>
@@ -1720,55 +1716,54 @@
 
       <!-- SLIDE 12: MATRIZ 10/10 Y CIERRE -->
       <section class="slide">
-        <div class="slide-req">📋 Acto II · Cierre Ejecutivo | Verificación Integral de Rúbrica (R1–R10)</div>
-        <h2 class="slide-title">✅ Matriz de Cumplimiento 10/10 y Cierre del Proyecto</h2>
+        <h2 class="slide-title">Verificación Integral y Cierre del Proyecto</h2>
         <div class="split-grid-62">
           <div class="info-card" style="padding: clamp(0.85rem, 1.6vh, 1.25rem) clamp(1rem, 1.5vw, 1.4rem);">
             <table class="rubric-table">
               <thead>
                 <tr>
                   <th>Req.</th>
-                  <th>Requisito Mínimo Oficial</th>
+                  <th>Criterio Técnico</th>
                   <th>Evidencia en el Repositorio</th>
                   <th>Estado</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td><strong>R1</strong></td><td>Layout base y ≥4 componentes (props/slots)</td><td><code>BaseLayout</code>, <code>BlogPost</code> + 16 componentes</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R2</strong></td><td>Tailwind/CSS scoped + fuente con Font API</td><td>Tailwind v4 + <em>Atkinson</em> (<code>fontProviders.local</code>)</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R3</strong></td><td>Colección Zod con ≥5 entradas</td><td><code>content.config.ts</code> con <strong>10 artículos</strong> (.md/.mdx)</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R4</strong></td><td>Rutas dinámicas y listado paginado</td><td><code>[...slug]</code>, <code>tags/[tag]</code> y <code>[...page]</code></td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R5</strong></td><td>Imágenes optimizadas <code>&lt;Image /&gt;</code></td><td>35 assets WebP/SVG con Sharp (<span class="hi-emerald">CLS = 0</span>)</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R6</strong></td><td>Isla interactiva con <code>client:*</code></td><td><code>BlogFilterIsland.tsx</code> (Preact <code>client:load</code>)</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R7</strong></td><td>View Transitions entre páginas</td><td><code>&lt;ClientRouter /&gt;</code> + <code>astro:after-swap</code></td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R8</strong></td><td>Función de servidor con validación</td><td><code>/contacto</code> SSR + <code>actions.contact</code> + Zod</td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R9</strong></td><td>SEO, sitemap y Lighthouse ≥ 90</td><td>OG/RSS/Sitemap + <span class="hi-emerald">4×100 Lighthouse</span></td><td><span class="status-pill">✅ Cumplido</span></td></tr>
-                <tr><td><strong>R10</strong></td><td>Repositorio GitHub y URL pública</td><td><code>wigsdev/portafolio-blog</code> + Vercel <strong>v1.0.0</strong></td><td><span class="status-pill">✅ Cumplido</span></td></tr>
+                <tr><td><strong>R1</strong></td><td>Layout base y componentes (props/slots)</td><td><strong>BaseLayout</strong>, <strong>BlogPost</strong> + 16 componentes</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R2</strong></td><td>Tailwind v4 + fuente con Font API</td><td>Tailwind v4 + <em>Atkinson</em> local</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R3</strong></td><td>Colección Zod con entradas tipadas</td><td><strong>content.config.ts</strong> · 10 artículos (.md/.mdx)</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R4</strong></td><td>Rutas dinámicas y listado paginado</td><td><strong>[...slug]</strong>, <strong>tags/[tag]</strong> y <strong>[...page]</strong></td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R5</strong></td><td>Imágenes optimizadas <code>&lt;Image /&gt;</code></td><td>35 assets WebP/SVG con Sharp (<span class="hi-emerald">CLS = 0</span>)</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R6</strong></td><td>Isla interactiva con <code>client:*</code></td><td><strong>BlogFilterIsland</strong> (Preact <code>client:load</code>)</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R7</strong></td><td>View Transitions entre páginas</td><td><code>&lt;ClientRouter /&gt;</code> + <code>astro:after-swap</code></td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R8</strong></td><td>Función de servidor con validación</td><td><strong>/contacto</strong> SSR + <code>actions.contact</code> + Zod</td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R9</strong></td><td>SEO, sitemap y Lighthouse ≥ 90</td><td>OG/RSS/Sitemap + <span class="hi-emerald">4×100 Lighthouse</span></td><td><span class="status-pill">✓ Cumplido</span></td></tr>
+                <tr><td><strong>R10</strong></td><td>Repositorio GitHub y URL pública</td><td><strong>wigsdev/portafolio-blog</strong> · Vercel <strong>v1.0.1</strong></td><td><span class="status-pill">✓ Cumplido</span></td></tr>
               </tbody>
             </table>
           </div>
 
           <div class="info-card highlight-card" style="justify-content: space-between; text-align: center;">
-            <h3 style="justify-content: center;">🚀 Gobernanza y Entrega Final</h3>
+            <h3 style="justify-content: center;">Gobernanza y Entrega Final</h3>
             <ul class="bullet-list" style="text-align: left; font-size: clamp(1rem, 1.22vw, 1.15rem); gap: 0.7rem;">
-              <li><strong>Gestión Ágil:</strong> 5 Sprints · 20 Tareas trazadas con Issues y PRs (<code>--merge</code>).</li>
-              <li><strong>Versionado:</strong> SemVer <span class="hi-brand">0.1.0 ➔ 1.0.0</span> documentado en <code>CHANGELOG.md</code>.</li>
-              <li><strong>Cero Deuda Técnica:</strong> <span class="hi-emerald">0/0/0</span> en <code>astro check</code> y <span class="hi-emerald">11/11</span> tests.</li>
+              <li><strong>Gestión Ágil:</strong> 5 Sprints · 20 tareas trazadas con Issues y PRs (<code>--merge</code>).</li>
+              <li><strong>Versionado:</strong> SemVer <span class="hi-brand">0.1.0 → 1.0.1</span> documentado en <strong>CHANGELOG.md</strong>.</li>
+              <li><strong>Calidad Verificada:</strong> <span class="hi-emerald">0 errores</span> en <code>astro check</code> y <span class="hi-emerald">11/11</span> tests.</li>
             </ul>
 
             <div class="demo-box" style="padding: 1.1rem; gap: 0.75rem;">
               <a href="https://portafolio-blog-seven.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-launch-demo" style="width: 100%; font-size: clamp(0.98rem, 1.18vw, 1.12rem);">
-                <span>🌐</span><span>Visitar Sitio en Vivo</span><span>↗</span>
+                <span>Visitar Sitio en Producción</span><span>↗</span>
               </a>
               <a href="https://github.com/wigsdev/portafolio-blog" target="_blank" rel="noopener noreferrer" class="btn-secondary-link" style="width: 100%;">
-                <span>💻</span><span>Ver Repositorio GitHub</span>
+                <span>Ver Repositorio en GitHub</span><span>↗</span>
               </a>
             </div>
 
             <div class="closing-banner">
-              🎉 ¡Muchas Gracias por su Atención!
+              Wilmer Gulcochía · ¿Preguntas?
               <p style="font-size: clamp(0.88rem, 1.04vw, 0.98rem); color: var(--text-secondary); font-weight: 400; margin-top: 0.3rem;">
-                Espacio abierto para preguntas del docente y revisión de código
+                Espacio abierto para preguntas y revisión técnica
               </p>
             </div>
           </div>
@@ -1781,8 +1776,7 @@
     <footer class="deck-footer">
       <button id="btn-prev" class="nav-btn" type="button" disabled>← Anterior</button>
       <div class="footer-center">
-        <div id="slide-counter" class="counter">Diapositiva 1 de 12</div>
-        <span class="shortcut-hint"><kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>F</kbd> pantalla completa · <kbd>Ctrl+P</kbd> PDF</span>
+        <div id="slide-counter" class="counter">1 / 12</div>
       </div>
       <button id="btn-next" class="nav-btn" type="button">Siguiente →</button>
     </footer>
@@ -2320,18 +2314,18 @@ describe("Auditoría SEO: Robots, Sitemap y Dominio Canónico", () =&gt; {
     const btnNext = document.getElementById('btn-next');
 
     const slideMeta = [
-      { act: 1, badge: "PORTADA · v1.0.0 · 4×100" },
-      { act: 1, badge: "EL DOLOR DEL USUARIO · R6 Y R9" },
-      { act: 1, badge: "PROPUESTA DE VALOR · 3 PILARES" },
-      { act: 1, badge: "DEMO EN VIVO INMEDIATA · R1–R10" },
-      { act: 1, badge: "UI/UX, WCAG AA Y SHARP · R2, R5, R7" },
-      { act: 2, badge: "ARQUITECTURA 95/5 Y VERCEL · R1, R8, R10" },
-      { act: 2, badge: "LAYOUTS, PROPS Y SLOTS · R1 Y R7" },
-      { act: 2, badge: "CONTENT LAYER Y ZOD · R3 Y R4" },
-      { act: 2, badge: "ZERO-JS E ISLA PREACT · R6" },
-      { act: 2, badge: "ASTRO ACTIONS + ZOD · R8" },
-      { act: 2, badge: "SEO, VITEST Y 4×100 · R9 Y R10" },
-      { act: 2, badge: "MATRIZ 10/10 Y CIERRE · R1–R10" }
+      { act: 1, badge: "PORTADA" },
+      { act: 1, badge: "PROBLEMA" },
+      { act: 1, badge: "SOLUCIÓN" },
+      { act: 1, badge: "DEMO EN VIVO" },
+      { act: 1, badge: "DISEÑO Y ASSETS" },
+      { act: 2, badge: "ARQUITECTURA" },
+      { act: 2, badge: "COMPONENTES" },
+      { act: 2, badge: "CONTENIDO" },
+      { act: 2, badge: "ISLAS ZERO-JS" },
+      { act: 2, badge: "SERVIDOR SSR" },
+      { act: 2, badge: "CALIDAD Y SEO" },
+      { act: 2, badge: "RESUMEN Y CIERRE" }
     ];
 
     let currentSlide = 0;
@@ -2343,11 +2337,11 @@ describe("Auditoría SEO: Robots, Sitemap y Dominio Canónico", () =&gt; {
       currentSlide = index;
 
       const meta = slideMeta[currentSlide] || { act: 1, badge: "PORTAFOLIO & BLOG" };
-      if (counter) counter.textContent = 'Diapositiva ' + (currentSlide + 1) + ' de ' + slides.length;
+      if (counter) counter.textContent = (currentSlide + 1) + ' / ' + slides.length;
       if (reqBadge) reqBadge.textContent = meta.badge;
 
       if (actPill) {
-        actPill.textContent = meta.act === 1 ? 'ACTO I · PRODUCTO' : 'ACTO II · INGENIERÍA';
+        actPill.textContent = meta.act === 1 ? 'PRODUCTO' : 'INGENIERÍA';
         actPill.className = 'act-pill ' + (meta.act === 1 ? 'act-1' : 'act-2');
       }
 
