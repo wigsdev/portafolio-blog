@@ -7,6 +7,10 @@ export interface PostItem {
   tags: string[];
   readingTime: number;
   heroImage?: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
+  authorAvatarSrc?: string;
+  authorAvatarSrcSet?: string;
 }
 
 interface Props {
@@ -26,8 +30,11 @@ export default function BlogCardItem({ post }: Props) {
           <img
             src={post.heroImage}
             alt={post.title}
+            width={post.heroImageWidth ?? 640}
+            height={post.heroImageHeight ?? 360}
             class="w-full h-full object-cover transition-transform duration-240 ease-in-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
             loading="lazy"
+            decoding="async"
           />
         </a>
       )}
@@ -62,12 +69,14 @@ export default function BlogCardItem({ post }: Props) {
         <footer class="flex items-center justify-between flex-wrap gap-2 text-xs text-text-muted mt-auto pt-3 border-t border-border">
           <div class="inline-flex items-center gap-1.5">
             <img
-              src="/foto.jpg"
+              src={post.authorAvatarSrc ?? "/foto.jpg"}
+              srcSet={post.authorAvatarSrcSet}
               alt="Wilmer Gulcochía"
-              width="20"
-              height="20"
+              width={20}
+              height={20}
               class="w-5 h-5 rounded-full object-cover shrink-0"
               loading="lazy"
+              decoding="async"
             />
             <span class="font-semibold text-text">Wilmer Gulcochía</span>
           </div>

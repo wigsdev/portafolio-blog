@@ -15,6 +15,16 @@ y este proyecto se adhiere a [Semantic Versioning (SemVer 2.0.0)](https://semver
 
 ---
 
+## [1.0.5] - 2026-12-11
+
+### Corregido
+
+- **Optimización de Imágenes con `getImage()` (Sharp) en `BlogCardItem.tsx`:**
+  - Procesamiento en build de portadas (`640×360` WebP) y avatar del autor (`20×20`, `densities: [1, 2]` WebP) mediante `getImage()` de `astro:assets` en `src/pages/blog/[...page].astro`.
+  - Adición de `width`, `height`, `srcSet` y `decoding="async"` en `src/components/BlogCardItem.tsx`, eliminando el uso de `/foto.jpg` sin optimizar (`24 KB` → `~238–504 B`) y reduciendo el peso de las portadas en `/blog/` a paridad exacta con `BlogCard.astro`.
+
+---
+
 ## [1.0.4] - 2026-12-04
 
 ### Corregido
