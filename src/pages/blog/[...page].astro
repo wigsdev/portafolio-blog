@@ -14,7 +14,9 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
   const posts = (await getCollection("blog")).sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
-  return paginate(posts, { pageSize: 7 });
+  // Reservamos posts[0] como tarjeta destacada en página 1 y paginamos el resto de 6 en 6
+  // para mantener grillas simétricas de 2x3 en todas las páginas
+  return paginate(posts.slice(1), { pageSize: 6 });
 }
 
 interface Props {
@@ -23,13 +25,13 @@ interface Props {
 
 const { page } = Astro.props;
 const isFirstPage = page.currentPage === 1;
-const featuredPost = isFirstPage ? page.data[0] : null;
 
 // Obtenemos TODOS los posts de la colección para que el filtro/buscador
 // tenga acceso al 100% del catálogo sin importar en qué página esté el usuario
 const allPosts = (await getCollection("blog")).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+const featuredPost = isFirstPage ? allPosts[0] : null;
 const uniqueTags = [
   ...new Set(allPosts.flatMap((p) => p.data.tags ?? [])),
 ].sort();
@@ -84,8 +86,8 @@ const postsParaIsla: PostItem[] = await Promise.all(
   }),
 );
 
-// Posts estáticos por defecto para la página actual
-const postsEstaticos = isFirstPage ? page.data.slice(1) : page.data;
+// Posts estáticos por defecto para la página actual (siempre múltiplos de 6 en páginas completas)
+const postsEstaticos = page.data;
 ---
 
 <BaseLayout

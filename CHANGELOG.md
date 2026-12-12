@@ -15,6 +15,27 @@ y este proyecto se adhiere a [Semantic Versioning (SemVer 2.0.0)](https://semver
 
 ---
 
+## [1.1.0] - 2026-12-11
+
+### Agregado
+
+- **8 Nuevos Artículos Técnicos Basados en la Arquitectura Real del Proyecto (`src/content/blog/`):**
+  - *Formularios sin JavaScript en el Cliente: Astro Actions, Zod y Progressive Enhancement* (`astro-actions-zod-progressive-enhancement.md`).
+  - *Modo Oscuro sin Parpadeo (0 FOUC) con Tailwind CSS v4 y View Transitions de Astro* (`modo-oscuro-sin-fouc-tailwind-view-transitions.md`).
+  - *Islas Preact y Slots Estáticos: Cómo Filtrar un Blog Paginado en Menos de 1 ms* (`islas-preact-slots-estaticos-filtrado-blog.md`).
+  - *Adaptador Dual en Astro: Probar SSR en Local con Node y Desplegar en Vercel Serverless* (`adaptador-dual-astro-node-vercel-serverless.md`).
+  - *Menú Hamburguesa Accesible con Tailwind CSS v4: El Conflicto entre `flex` y `[hidden]`* (`menu-hamburguesa-accesible-tailwind-v4-hidden.md`).
+  - *Testing Automatizado en Astro con Vitest, `astro check` y Husky* (`testing-automatizado-astro-vitest-husky.md`).
+  - *SEO Técnico 100% Automatizado en Astro: Sitemap, RSS, `robots.txt` y Fuentes Locales* (`seo-tecnico-automatizado-astro-sitemap-rss-fuentes.md`).
+  - *De `.json` a `.ts`: Por Qué Tipar tus Catálogos con `ImageMetadata` en Astro Evita Enlaces Rotos* (`de-json-a-typescript-image-metadata-astro.md`).
+- **8 Portadas Editoriales WebP (`1024×576` 16:9):** Generadas y optimizadas con Sharp en `src/assets/blog-*.webp` en estética dark-tech consistente con el catálogo existente (ampliando el blog de 10 a 18 artículos y 3 páginas estáticas).
+
+### Corregido
+
+- **Simetría de Paginación en `/blog/` (`src/pages/blog/[...page].astro`):** Paginación de `posts.slice(1)` con `pageSize: 6` reservando `allPosts[0]` como tarjeta destacada de página 1, garantizando grillas simétricas de `2×3` (6 artículos) en todas las páginas completas sin tarjetas huérfanas en `/blog/2/`.
+
+---
+
 ## [1.0.5] - 2026-12-11
 
 ### Corregido
